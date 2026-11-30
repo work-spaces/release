@@ -3,10 +3,10 @@
 This repo is used to test and release `spaces`.
 
 ```sh
-export SPACES_TAG=v0.23.5
-export PREVIOUS_SPACES_TAG=v0.23.4
+export SPACES_TAG=v0.23.6
+export PREVIOUS_SPACES_TAG=v0.23.5
 export SDK_TAG=v0.5.4
-export PACKAGES_TAG=v0.2.83
+export PACKAGES_TAG=v0.2.84
 spaces checkout-repo \
     --url=https://github.com/work-spaces/release \
     --rev=main \
